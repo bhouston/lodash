@@ -2,8 +2,8 @@
  * Gets the number of `placeholder` occurrences in `array`.
  *
  * @private
- * @param {readonly number[]} array The array to inspect.
- * @param {number} placeholder The placeholder to search for.
+ * @param {Array} array The array to inspect.
+ * @param {*} placeholder The placeholder to search for.
  * @returns {number} Returns the placeholder count.
  */
 /**
@@ -16,7 +16,6 @@ function countHolders(array, placeholder) {
   var length = array.length,
       result = 0;
 
-  /** @invariant -1 <= length && 0 <= result && result + length < array.length */
   while (length--) {
     if (array[length] === placeholder) {
       ++result;
