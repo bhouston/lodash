@@ -6,9 +6,9 @@
  * @returns {boolean} Returns `true` if `value` is `NaN`, else `false`.
  */
 /**
- * RattleScript contract, checked for numbers only.
+ * RattleScript contract, checked for any value.
  *
- * @param {number} value
+ * @param {unknown} value
  * @returns {boolean}
  * @ensures result === Number.isNaN(value)
  */

@@ -16,12 +16,11 @@
  * // => false
  */
 /**
- * RattleScript contract, checked for numbers, `null` and `undefined` only.
+ * RattleScript contract, checked for any value.
  *
- * @param {number|null|undefined} value
+ * @param {unknown} value
  * @returns {boolean}
- * @ensures implies(value === undefined, result)
- * @ensures implies(value !== undefined, !result)
+ * @ensures result === (value === undefined)
  */
 function isUndefined(value) {
   return value === undefined;

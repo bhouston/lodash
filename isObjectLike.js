@@ -22,6 +22,13 @@
  * _.isObjectLike(null);
  * // => false
  */
+/**
+ * RattleScript contract, checked for any value.
+ *
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures result === (typeof value === 'object' && value !== null)
+ */
 function isObjectLike(value) {
   return value != null && typeof value == 'object';
 }

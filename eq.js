@@ -31,12 +31,12 @@
  * // => true
  */
 /**
- * RattleScript contract, checked for numbers only.
+ * RattleScript contract, checked for any value.
  *
- * @param {number} value
- * @param {number} other
+ * @param {unknown} value
+ * @param {unknown} other
  * @returns {boolean}
- * @ensures sameValueZero: result === (Object.is(value, other) || (value === 0 && other === 0))
+ * @ensures sameValueZero: result === (value === other || (Number.isNaN(value) && Number.isNaN(other)))
  */
 function eq(value, other) {
   return value === other || (value !== value && other !== other);

@@ -15,10 +15,10 @@
  * // => true
  */
 /**
- * RattleScript contract, checked for numbers only.
+ * RattleScript contract, checked for any value.
  *
- * @param {number} value
- * @returns {number}
+ * @param {unknown} value
+ * @returns {unknown}
  * @ensures Object.is(result, value)
  */
 function identity(value) {

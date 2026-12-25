@@ -19,9 +19,9 @@
  * // => false
  */
 /**
- * RattleScript contract, checked for numbers, `null` and `undefined` only.
+ * RattleScript contract, checked for any value.
  *
- * @param {number|null|undefined} value
+ * @param {unknown} value
  * @returns {boolean}
  * @ensures result === (value === null || value === undefined)
  */
