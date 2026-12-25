@@ -16,6 +16,12 @@
  * console.log(arrays[0] === arrays[1]);
  * // => false
  */
+/**
+ * RattleScript contract.
+ *
+ * @returns {readonly number[]}
+ * @ensures result.length === 0
+ */
 function stubArray() {
   return [];
 }

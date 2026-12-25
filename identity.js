@@ -14,6 +14,13 @@
  * console.log(_.identity(object) === object);
  * // => true
  */
+/**
+ * RattleScript contract, checked for numbers only.
+ *
+ * @param {number} value
+ * @returns {number}
+ * @ensures Object.is(result, value)
+ */
 function identity(value) {
   return value;
 }
