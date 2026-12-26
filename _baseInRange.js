@@ -12,6 +12,8 @@ var nativeMax = Math.max,
  * @returns {boolean} Returns `true` if `number` is in the range, else `false`.
  */
 /**
+ * RattleScript contract, checked for numbers only.
+ *
  * @param {number} number
  * @param {number} start
  * @param {number} end

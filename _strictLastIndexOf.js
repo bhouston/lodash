@@ -9,6 +9,8 @@
  * @returns {number} Returns the index of the matched value, else `-1`.
  */
 /**
+ * RattleScript contract, checked for arrays of numbers.
+ *
  * @param {readonly number[]} array
  * @param {number} value
  * @param {int} fromIndex
@@ -16,6 +18,7 @@
  * @requires 0 <= fromIndex && fromIndex < array.length
  * @ensures -1 <= result && result <= fromIndex
  * @ensures result === -1 || array[result] === value
+ * @ensures forall(result + 1, fromIndex + 1, (i) => array[i] !== value)
  */
 function strictLastIndexOf(array, value, fromIndex) {
   var index = fromIndex + 1;
