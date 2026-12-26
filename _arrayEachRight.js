@@ -7,6 +7,17 @@
  * @param {Function} iteratee The function invoked per iteration.
  * @returns {Array} Returns `array`.
  */
+/**
+ * RattleScript contract.
+ *
+ * @template T
+ * @param {readonly T[]} array
+ * @param {(value: T, index: number, array: readonly T[]) => boolean} iteratee
+ * @returns {readonly T[]}
+ * @pure iteratee
+ * @ensures result.length === array.length
+ * @ensures result.every((value, i) => Object.is(value, array[i]))
+ */
 function arrayEachRight(array, iteratee) {
   var length = array == null ? 0 : array.length;
 
