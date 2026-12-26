@@ -21,6 +21,16 @@
  *  .value();
  * // => [2, 1]
  */
+/**
+ * RattleScript contract.
+ *
+ * @template T
+ * @param {T} value
+ * @param {(value: T) => void} interceptor
+ * @returns {T}
+ * @pure interceptor
+ * @ensures Object.is(result, value)
+ */
 function tap(value, interceptor) {
   interceptor(value);
   return value;

@@ -11,6 +11,12 @@
  * _.times(2, _.stubString);
  * // => ['', '']
  */
+/**
+ * RattleScript contract.
+ *
+ * @returns {string}
+ * @ensures result === ''
+ */
 function stubString() {
   return '';
 }

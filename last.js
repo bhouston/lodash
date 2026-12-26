@@ -12,6 +12,14 @@
  * _.last([1, 2, 3]);
  * // => 3
  */
+/**
+ * RattleScript contract, checked for arrays of numbers.
+ *
+ * @param {readonly number[]} array
+ * @returns {number | undefined}
+ * @ensures empty: array.length !== 0 || result === undefined
+ * @ensures last: array.length === 0 || Object.is(result, array[array.length - 1])
+ */
 function last(array) {
   var length = array == null ? 0 : array.length;
   return length ? array[length - 1] : undefined;

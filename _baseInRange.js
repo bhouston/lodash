@@ -11,6 +11,15 @@ var nativeMax = Math.max,
  * @param {number} end The end of the range.
  * @returns {boolean} Returns `true` if `number` is in the range, else `false`.
  */
+/**
+ * RattleScript contract, checked for numbers only.
+ *
+ * @param {number} number
+ * @param {number} start
+ * @param {number} end
+ * @returns {boolean}
+ * @ensures result === (start <= end ? start <= number && number < end : end <= number && number < start)
+ */
 function baseInRange(number, start, end) {
   return number >= nativeMin(start, end) && number < nativeMax(start, end);
 }

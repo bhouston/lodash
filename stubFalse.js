@@ -11,6 +11,12 @@
  * _.times(2, _.stubFalse);
  * // => [false, false]
  */
+/**
+ * RattleScript contract.
+ *
+ * @returns {boolean}
+ * @ensures result === false
+ */
 function stubFalse() {
   return false;
 }

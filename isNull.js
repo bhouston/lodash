@@ -15,6 +15,13 @@
  * _.isNull(void 0);
  * // => false
  */
+/**
+ * RattleScript contract, checked for any value.
+ *
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures result === (value === null)
+ */
 function isNull(value) {
   return value === null;
 }

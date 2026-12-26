@@ -21,6 +21,16 @@
  *  .value();
  * // => ['abc']
  */
+/**
+ * RattleScript contract.
+ *
+ * @template T
+ * @param {T} value
+ * @param {(value: T) => T} interceptor
+ * @returns {T}
+ * @pure interceptor
+ * @ensures Object.is(result, interceptor(value))
+ */
 function thru(value, interceptor) {
   return interceptor(value);
 }

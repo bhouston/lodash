@@ -15,6 +15,13 @@
  * _.isUndefined(null);
  * // => false
  */
+/**
+ * RattleScript contract, checked for any value.
+ *
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures result === (value === undefined)
+ */
 function isUndefined(value) {
   return value === undefined;
 }

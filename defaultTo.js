@@ -18,6 +18,15 @@
  * _.defaultTo(undefined, 10);
  * // => 10
  */
+/**
+ * RattleScript contract, checked for any value.
+ *
+ * @param {unknown} value
+ * @param {unknown} defaultValue
+ * @returns {unknown}
+ * @ensures missing: (value !== null && value !== undefined && !Number.isNaN(value)) || Object.is(result, defaultValue)
+ * @ensures present: value === null || value === undefined || Number.isNaN(value) || Object.is(result, value)
+ */
 function defaultTo(value, defaultValue) {
   return (value == null || value !== value) ? defaultValue : value;
 }

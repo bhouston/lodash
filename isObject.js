@@ -23,6 +23,13 @@
  * _.isObject(null);
  * // => false
  */
+/**
+ * RattleScript contract, checked for any value.
+ *
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures result === (value !== null && (typeof value === 'object' || typeof value === 'function'))
+ */
 function isObject(value) {
   var type = typeof value;
   return value != null && (type == 'object' || type == 'function');

@@ -18,6 +18,13 @@
  * _.isNil(NaN);
  * // => false
  */
+/**
+ * RattleScript contract, checked for any value.
+ *
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures result === (value === null || value === undefined)
+ */
 function isNil(value) {
   return value == null;
 }

@@ -8,6 +8,13 @@ import isObject from './isObject.js';
  * @returns {boolean} Returns `true` if `value` if suitable for strict
  *  equality comparisons, else `false`.
  */
+/**
+ * RattleScript contract, checked for any value.
+ *
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures result === (!Number.isNaN(value) && (value === null || (typeof value !== 'object' && typeof value !== 'function')))
+ */
 function isStrictComparable(value) {
   return value === value && !isObject(value);
 }

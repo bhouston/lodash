@@ -30,6 +30,14 @@
  * _.eq(NaN, NaN);
  * // => true
  */
+/**
+ * RattleScript contract, checked for any value.
+ *
+ * @param {unknown} value
+ * @param {unknown} other
+ * @returns {boolean}
+ * @ensures sameValueZero: result === (value === other || (Number.isNaN(value) && Number.isNaN(other)))
+ */
 function eq(value, other) {
   return value === other || (value !== value && other !== other);
 }
