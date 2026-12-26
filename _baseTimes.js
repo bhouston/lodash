@@ -9,10 +9,10 @@
  */
 function baseTimes(n, iteratee) {
   var index = -1,
-      result = Array(n);
+      result = [];
 
   while (++index < n) {
-    result[index] = iteratee(index);
+    result.push(iteratee(index));
   }
   return result;
 }

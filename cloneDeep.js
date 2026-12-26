@@ -1,7 +1,7 @@
 import baseClone from './_baseClone.js';
 
 /** Used to compose bitmasks for cloning. */
-var CLONE_DEEP_FLAG = 1,
+const CLONE_DEEP_FLAG = 1,
     CLONE_SYMBOLS_FLAG = 4;
 
 /**

@@ -10,10 +10,10 @@
 function arrayMap(array, iteratee) {
   var index = -1,
       length = array == null ? 0 : array.length,
-      result = Array(length);
+      result = [];
 
   while (++index < length) {
-    result[index] = iteratee(array[index], index, array);
+    result.push(iteratee(array[index], index, array));
   }
   return result;
 }

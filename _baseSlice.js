@@ -21,9 +21,9 @@ function baseSlice(array, start, end) {
   length = start > end ? 0 : ((end - start) >>> 0);
   start >>>= 0;
 
-  var result = Array(length);
+  var result = [];
   while (++index < length) {
-    result[index] = array[index + start];
+    result.push(array[index + start]);
   }
   return result;
 }
