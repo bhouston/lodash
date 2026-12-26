@@ -27,6 +27,14 @@ var MAX_SAFE_INTEGER = 9007199254740991;
  * _.isLength('3');
  * // => false
  */
+/**
+ * RattleScript contract, checked for any value.
+ *
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures exact: result === (typeof value === 'number' && Number.isInteger(value) && value > -1 && value <= 9007199254740991)
+ * @ensures safe: !result || (typeof value === 'number' && Number.isSafeInteger(value) && value >= 0)
+ */
 function isLength(value) {
   return typeof value == 'number' &&
     value > -1 && value % 1 == 0 && value <= MAX_SAFE_INTEGER;

@@ -16,6 +16,14 @@
  * _.head([]);
  * // => undefined
  */
+/**
+ * RattleScript contract, checked for arrays of numbers.
+ *
+ * @param {readonly number[]} array
+ * @returns {number | undefined}
+ * @ensures empty: array.length !== 0 || result === undefined
+ * @ensures first: array.length === 0 || Object.is(result, array[0])
+ */
 function head(array) {
   return (array && array.length) ? array[0] : undefined;
 }
