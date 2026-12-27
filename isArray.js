@@ -21,6 +21,8 @@
  * _.isArray(_.noop);
  * // => false
  */
-var isArray = Array.isArray;
+function isArray(value) {
+  return Array.isArray(value);
+}
 
 export default isArray;

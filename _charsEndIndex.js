@@ -12,7 +12,11 @@ import baseIndexOf from './_baseIndexOf.js';
 function charsEndIndex(strSymbols, chrSymbols) {
   var index = strSymbols.length;
 
-  while (index-- && baseIndexOf(chrSymbols, strSymbols[index], 0) > -1) {}
+  while (index--) {
+    if (baseIndexOf(chrSymbols, strSymbols[index], 0) === -1) {
+      return index;
+    }
+  }
   return index;
 }
 

@@ -15,7 +15,7 @@ function toKey(value) {
     return value;
   }
   var result = (value + '');
-  return (result == '0' && (1 / value) == -INFINITY) ? '-0' : result;
+  return (result == '0' && (1 / +value) == -INFINITY) ? '-0' : result;
 }
 
 export default toKey;

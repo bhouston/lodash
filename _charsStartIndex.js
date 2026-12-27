@@ -13,7 +13,11 @@ function charsStartIndex(strSymbols, chrSymbols) {
   var index = -1,
       length = strSymbols.length;
 
-  while (++index < length && baseIndexOf(chrSymbols, strSymbols[index], 0) > -1) {}
+  while (++index < length) {
+    if (baseIndexOf(chrSymbols, strSymbols[index], 0) === -1) {
+      return index;
+    }
+  }
   return index;
 }
 

@@ -15,9 +15,9 @@ import compareAscending from './_compareAscending.js';
  * @returns {number} Returns the sort order indicator for `object`.
  */
 function compareMultiple(object, other, orders) {
+  const objCriteria = object.criteria,
+      othCriteria = other.criteria;
   var index = -1,
-      objCriteria = object.criteria,
-      othCriteria = other.criteria,
       length = objCriteria.length,
       ordersLength = orders.length;
 
