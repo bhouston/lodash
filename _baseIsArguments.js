@@ -11,6 +11,13 @@ var argsTag = '[object Arguments]';
  * @param {*} value The value to check.
  * @returns {boolean} Returns `true` if `value` is an `arguments` object,
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures implies(typeof value !== 'object' || value === null, !result)
+ */
 function baseIsArguments(value) {
   return isObjectLike(value) && baseGetTag(value) == argsTag;
 }

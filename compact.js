@@ -13,10 +13,19 @@
  * _.compact([0, 1, false, 2, '', 3]);
  * // => [1, 2, 3]
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {readonly number[]} array
+ * @returns {readonly number[]}
+ * @ensures result.length <= array.length
+ * @ensures forall(0, result.length, (i) => result[i] !== 0 && !Number.isNaN(result[i]))
+ */
 function compact(array) {
   var index = -1,
       length = array == null ? 0 : array.length,
       resIndex = 0,
+      /** @type {number[]} */
       result = [];
 
   while (++index < length) {

@@ -20,6 +20,18 @@ import toNumber from './toNumber.js';
  * _.clamp(10, -5, 5);
  * // => 5
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {number} number
+ * @param {number} [lower]
+ * @param {number} [upper]
+ * @returns {number}
+ * @ensures implies(Number.isNaN(number), Number.isNaN(result))
+ * @ensures implies(lower === undefined && upper === undefined, Object.is(result, number))
+ * @ensures implies(!Number.isNaN(number) && lower !== undefined && upper !== undefined && lower <= upper, lower <= result && result <= upper)
+ * @ensures implies(lower !== undefined && upper !== undefined && lower <= number && number <= upper, Object.is(result, number))
+ */
 function clamp(number, lower, upper) {
   if (upper === undefined) {
     upper = lower;

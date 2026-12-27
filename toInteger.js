@@ -26,6 +26,15 @@ import toFinite from './toFinite.js';
  * _.toInteger('3.2');
  * // => 3
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {number} value
+ * @returns {number}
+ * @ensures Number.isInteger(result)
+ * @ensures implies(Number.isSafeInteger(value), Number.isSafeInteger(result) && result === value)
+ * @ensures implies(Number.isInteger(value), result === value)
+ */
 function toInteger(value) {
   var result = toFinite(value),
       remainder = result % 1;

@@ -11,6 +11,16 @@ var nativeFloor = Math.floor,
  * @param {number} upper The upper bound.
  * @returns {number} Returns the random number.
  */
+/**
+ * RattleScript contract. It is not verified: `@trusted` makes RattleScript assume it.
+ *
+ * @trusted
+ * @param {int} lower
+ * @param {int} upper
+ * @returns {int}
+ * @requires 0 <= lower && lower <= upper && upper <= 4294967295
+ * @ensures lower <= result && result <= upper
+ */
 function baseRandom(lower, upper) {
   return lower + nativeFloor(nativeRandom() * (upper - lower + 1));
 }

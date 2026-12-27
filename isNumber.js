@@ -30,6 +30,13 @@ var numberTag = '[object Number]';
  * _.isNumber('3');
  * // => false
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures implies(typeof value !== 'object' || value === null, result === (typeof value === 'number'))
+ */
 function isNumber(value) {
   return typeof value == 'number' ||
     (isObjectLike(value) && baseGetTag(value) == numberTag);

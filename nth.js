@@ -22,6 +22,17 @@ import toInteger from './toInteger.js';
  * _.nth(array, -2);
  * // => 'c';
  */
+/**
+ * RattleScript contract.
+ *
+ * @template T
+ * @param {readonly T[]} array
+ * @param {int} n
+ * @returns {T | undefined}
+ * @ensures implies(n >= array.length || n < -array.length, result === undefined)
+ * @ensures implies(0 <= n && n < array.length, Object.is(result, array[n]))
+ * @ensures implies(-array.length <= n && n < 0, Object.is(result, array[array.length + n]))
+ */
 function nth(array, n) {
   return (array && array.length) ? baseNth(array, toInteger(n)) : undefined;
 }

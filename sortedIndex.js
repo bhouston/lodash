@@ -17,6 +17,14 @@ import baseSortedIndex from './_baseSortedIndex.js';
  * _.sortedIndex([30, 50], 40);
  * // => 1
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {readonly number[]} array
+ * @param {number} value
+ * @returns {int}
+ * @ensures 0 <= result && result <= array.length
+ */
 function sortedIndex(array, value) {
   return baseSortedIndex(array, value);
 }

@@ -29,6 +29,13 @@ const CLONE_SYMBOLS_FLAG = 4;
  * console.log(shallow[0] === objects[0]);
  * // => true
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {unknown} value
+ * @returns {unknown}
+ * @ensures implies((typeof value !== 'object' && typeof value !== 'function') || value === null, Object.is(result, value))
+ */
 function clone(value) {
   return baseClone(value, CLONE_SYMBOLS_FLAG);
 }

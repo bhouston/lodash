@@ -7,6 +7,15 @@
  * @param {Function} iteratee The function invoked per iteration.
  * @returns {number} Returns the sum.
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {readonly number[]} array
+ * @param {(value: number) => number} iteratee
+ * @returns {number | undefined}
+ * @pure iteratee
+ * @ensures (result === undefined) === (array.length === 0)
+ */
 function baseSum(array, iteratee) {
   var result,
       index = -1,

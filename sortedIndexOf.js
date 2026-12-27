@@ -17,6 +17,14 @@ import eq from './eq.js';
  * _.sortedIndexOf([4, 5, 5, 5, 6], 5);
  * // => 1
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {readonly number[]} array
+ * @param {number} value
+ * @returns {int}
+ * @ensures result === -1 || (0 <= result && result < array.length && (array[result] === value || (Number.isNaN(array[result]) && Number.isNaN(value))))
+ */
 function sortedIndexOf(array, value) {
   var length = array == null ? 0 : array.length;
   if (length) {

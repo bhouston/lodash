@@ -9,6 +9,13 @@ import isPlainObject from './isPlainObject.js';
  * @param {string} key The key of the property to inspect.
  * @returns {*} Returns the uncloned value or `undefined` to defer cloning to `_.cloneDeep`.
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {unknown} value
+ * @returns {unknown}
+ * @ensures implies((typeof value !== 'object' && typeof value !== 'function') || value === null, Object.is(result, value))
+ */
 function customOmitClone(value) {
   return isPlainObject(value) ? undefined : value;
 }

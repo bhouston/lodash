@@ -11,6 +11,13 @@ var dateTag = '[object Date]';
  * @param {*} value The value to check.
  * @returns {boolean} Returns `true` if `value` is a date object, else `false`.
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures implies(typeof value !== 'object' || value === null, !result)
+ */
 function baseIsDate(value) {
   return isObjectLike(value) && baseGetTag(value) == dateTag;
 }

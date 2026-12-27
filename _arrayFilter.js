@@ -7,10 +7,20 @@
  * @param {Function} predicate The function invoked per iteration.
  * @returns {Array} Returns the new filtered array.
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {readonly number[]} array
+ * @param {(value: number, index: number, array: readonly number[]) => boolean} predicate
+ * @returns {readonly number[]}
+ * @pure predicate
+ * @ensures result.length <= array.length
+ */
 function arrayFilter(array, predicate) {
   var index = -1,
       length = array == null ? 0 : array.length,
       resIndex = 0,
+      /** @type {number[]} */
       result = [];
 
   while (++index < length) {

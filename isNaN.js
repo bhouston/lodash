@@ -28,6 +28,13 @@ import isNumber from './isNumber.js';
  * _.isNaN(undefined);
  * // => false
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {number} value
+ * @returns {boolean}
+ * @ensures implies(typeof value !== 'object', result === (typeof value === 'number' && Number.isNaN(value)))
+ */
 function isNaN(value) {
   // An `NaN` primitive is the only value that is not equal to itself.
   // Perform the `toStringTag` check first to avoid errors with some

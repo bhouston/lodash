@@ -40,6 +40,16 @@ import toNumber from './toNumber.js';
  * _.inRange(-3, -2, -6);
  * // => true
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {number} number
+ * @param {number} start
+ * @param {number} [end]
+ * @returns {boolean}
+ * @requires Number.isFinite(start) && (end === undefined || Number.isFinite(end))
+ * @ensures result === (end === undefined ? number >= Math.min(0, start) && number < Math.max(0, start) : number >= Math.min(start, end) && number < Math.max(start, end))
+ */
 function inRange(number, start, end) {
   start = toFinite(start);
   if (end === undefined) {

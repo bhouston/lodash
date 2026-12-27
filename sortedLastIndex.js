@@ -18,6 +18,14 @@ import baseSortedIndex from './_baseSortedIndex.js';
  * _.sortedLastIndex([4, 5, 5, 5, 6], 5);
  * // => 4
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {readonly number[]} array
+ * @param {number} value
+ * @returns {int}
+ * @ensures 0 <= result && result <= array.length
+ */
 function sortedLastIndex(array, value) {
   return baseSortedIndex(array, value, true);
 }

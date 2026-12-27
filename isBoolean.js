@@ -21,6 +21,13 @@ var boolTag = '[object Boolean]';
  * _.isBoolean(null);
  * // => false
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures implies(typeof value !== 'object' || value === null, result === (typeof value === 'boolean'))
+ */
 function isBoolean(value) {
   return value === true || value === false ||
     (isObjectLike(value) && baseGetTag(value) == boolTag);

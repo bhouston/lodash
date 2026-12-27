@@ -8,6 +8,15 @@ import isIndex from './_isIndex.js';
  * @param {number} n The index of the element to return.
  * @returns {*} Returns the nth element of `array`.
  */
+/**
+ * RattleScript contract.
+ *
+ * @template T
+ * @param {readonly T[]} array
+ * @param {int} n
+ * @returns {T | undefined}
+ * @ensures n >= array.length || n < -array.length ? result === undefined : Object.is(result, array[n < 0 ? array.length + n : n])
+ */
 function baseNth(array, n) {
   var length = array.length;
   if (!length) {

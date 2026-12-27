@@ -28,6 +28,14 @@ var MAX_SAFE_INTEGER = 9007199254740991;
  * _.toSafeInteger('3.2');
  * // => 3
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {number} value
+ * @returns {number}
+ * @ensures Number.isSafeInteger(result)
+ * @ensures implies(Number.isSafeInteger(value), result === value)
+ */
 function toSafeInteger(value) {
   return value
     ? baseClamp(toInteger(value), -MAX_SAFE_INTEGER, MAX_SAFE_INTEGER)

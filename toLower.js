@@ -21,6 +21,13 @@ import toString from './toString.js';
  * _.toLower('__FOO_BAR__');
  * // => '__foo_bar__'
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {unknown} value
+ * @returns {string}
+ * @ensures implies(value === null || value === undefined, result === '')
+ */
 function toLower(value) {
   return toString(value).toLowerCase();
 }

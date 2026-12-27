@@ -16,6 +16,17 @@ var symToStringTag = Symbol ? Symbol.toStringTag : undefined;
  * @param {*} value The value to query.
  * @returns {string} Returns the `toStringTag`.
  */
+/**
+ * RattleScript contract. It is not verified: `@trusted` makes RattleScript assume it.
+ *
+ * @trusted
+ * @param {unknown} value
+ * @returns {string}
+ * @ensures implies(typeof value === 'number', result === '[object Number]')
+ * @ensures implies(typeof value === 'string', result === '[object String]')
+ * @ensures implies(typeof value === 'boolean', result === '[object Boolean]')
+ * @ensures implies(typeof value === 'symbol', result === '[object Symbol]')
+ */
 function baseGetTag(value) {
   if (value == null) {
     return value === undefined ? undefinedTag : nullTag;
