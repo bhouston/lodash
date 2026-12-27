@@ -9,10 +9,10 @@
  * @returns {number} Returns the index of the matched value, else `-1`.
  */
 /**
- * RattleScript contract, checked for arrays of numbers.
+ * RattleScript contract.
  *
- * @param {readonly number[]} array
- * @param {number} value
+ * @param {readonly unknown[]} array
+ * @param {unknown} value
  * @param {int} fromIndex
  * @returns {int}
  * @requires 0 <= fromIndex

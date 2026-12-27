@@ -28,11 +28,24 @@ var nativeMax = Math.max,
  * _.lastIndexOf([1, 2, 1, 2], 2, 2);
  * // => 1
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {readonly unknown[]} array
+ * @param {unknown} value
+ * @param {int} fromIndex
+ * @returns {int}
+ * @ensures -1 <= result && result < array.length
+ * @ensures implies(fromIndex >= 0, result <= fromIndex)
+ * @ensures implies(!Number.isNaN(value), result === -1 || array[result] === value)
+ * @ensures implies(!Number.isNaN(value), forall(result + 1, fromIndex < 0 ? Math.min(array.length, Math.max(0, array.length + fromIndex) + 1) : Math.min(array.length - 1, fromIndex) + 1, (i) => array[i] !== value))
+ */
 function lastIndexOf(array, value, fromIndex) {
   var length = array == null ? 0 : array.length;
   if (!length) {
     return -1;
   }
+  /** @type {int} */
   var index = length;
   if (fromIndex !== undefined) {
     index = toInteger(fromIndex);

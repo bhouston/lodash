@@ -28,6 +28,15 @@ import baseIsEqual from './_baseIsEqual.js';
  * object === other;
  * // => false
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {unknown} value
+ * @param {unknown} other
+ * @returns {boolean}
+ * @ensures implies(value === other, result)
+ * @ensures implies(value === null || value === undefined || other === null || other === undefined || (typeof value !== 'object' && typeof other !== 'object'), result === (value === other || (Number.isNaN(value) && Number.isNaN(other))))
+ */
 function isEqual(value, other) {
   return baseIsEqual(value, other);
 }

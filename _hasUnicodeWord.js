@@ -8,6 +8,13 @@ var reHasUnicodeWord = /[a-z][A-Z]|[A-Z]{2}[a-z]|[0-9][a-zA-Z]|[a-zA-Z][0-9]|[^a
  * @param {string} string The string to inspect.
  * @returns {boolean} Returns `true` if a word is found, else `false`.
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {string} string
+ * @returns {boolean}
+ * @ensures result === /[a-z][A-Z]|[A-Z]{2}[a-z]|[0-9][a-zA-Z]|[a-zA-Z][0-9]|[^a-zA-Z0-9 ]/.test(string)
+ */
 function hasUnicodeWord(string) {
   return reHasUnicodeWord.test(string);
 }

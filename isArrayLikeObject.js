@@ -26,6 +26,14 @@ import isObjectLike from './isObjectLike.js';
  * _.isArrayLikeObject(_.noop);
  * // => false
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {any} value
+ * @returns {boolean}
+ * @ensures implies(typeof value !== 'object' || value === null, !result)
+ * @ensures value === null || value === undefined || !result || Number.isSafeInteger(value.length)
+ */
 function isArrayLikeObject(value) {
   return isObjectLike(value) && isArrayLike(value);
 }

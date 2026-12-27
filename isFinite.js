@@ -27,6 +27,13 @@ var nativeIsFinite = Number.isFinite;
  * _.isFinite('3');
  * // => false
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures result === Number.isFinite(value)
+ */
 function isFinite(value) {
   return typeof value == 'number' && nativeIsFinite(value);
 }

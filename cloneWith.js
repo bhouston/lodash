@@ -34,6 +34,14 @@ const CLONE_SYMBOLS_FLAG = 4;
  * console.log(el.childNodes.length);
  * // => 0
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {unknown} value
+ * @param {unknown} [customizer]
+ * @returns {unknown}
+ * @ensures implies(typeof customizer !== 'function' && ((typeof value !== 'object' && typeof value !== 'function') || value === null), Object.is(result, value))
+ */
 function cloneWith(value, customizer) {
   customizer = typeof customizer == 'function' ? customizer : undefined;
   return baseClone(value, CLONE_SYMBOLS_FLAG, customizer);

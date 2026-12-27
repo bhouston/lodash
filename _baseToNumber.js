@@ -11,6 +11,16 @@ var NAN = 0 / 0;
  * @param {*} value The value to process.
  * @returns {number} Returns the number.
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {any} value
+ * @returns {number}
+ * @ensures implies(typeof value === 'number', Object.is(result, value))
+ * @ensures implies(typeof value === 'symbol' || value === undefined, Number.isNaN(result))
+ * @ensures implies(value === null || value === false, Object.is(result, 0))
+ * @ensures implies(value === true, result === 1)
+ */
 function baseToNumber(value) {
   if (typeof value == 'number') {
     return value;

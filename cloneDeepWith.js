@@ -32,6 +32,14 @@ const CLONE_DEEP_FLAG = 1,
  * console.log(el.childNodes.length);
  * // => 20
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {unknown} value
+ * @param {unknown} [customizer]
+ * @returns {unknown}
+ * @ensures implies(typeof customizer !== 'function' && ((typeof value !== 'object' && typeof value !== 'function') || value === null), Object.is(result, value))
+ */
 function cloneDeepWith(value, customizer) {
   customizer = typeof customizer == 'function' ? customizer : undefined;
   return baseClone(value, CLONE_DEEP_FLAG | CLONE_SYMBOLS_FLAG, customizer);

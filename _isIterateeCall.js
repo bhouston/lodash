@@ -13,6 +13,16 @@ import isObject from './isObject.js';
  * @returns {boolean} Returns `true` if the arguments are from an iteratee call,
  *  else `false`.
  */
+/**
+ * RattleScript contract. It is not verified: `@trusted` makes RattleScript assume it.
+ *
+ * @trusted
+ * @param {any} value
+ * @param {any} index
+ * @param {any} object
+ * @returns {boolean}
+ * @ensures implies(result, typeof index === 'number' || typeof index === 'string')
+ */
 function isIterateeCall(value, index, object) {
   if (!isObject(object)) {
     return false;

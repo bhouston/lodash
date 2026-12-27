@@ -8,6 +8,14 @@ import isSymbol from './isSymbol.js';
  * @param {*} other The other value to compare.
  * @returns {number} Returns the sort order indicator for `value`.
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {number} value
+ * @param {number} other
+ * @returns {int}
+ * @ensures result === (value === other ? 0 : value > other || Number.isNaN(value) ? 1 : -1)
+ */
 function compareAscending(value, other) {
   if (value !== other) {
     var valIsDefined = value !== undefined,

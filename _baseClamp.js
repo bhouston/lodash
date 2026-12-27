@@ -19,6 +19,8 @@
  * @ensures atLeastLower: implies(!Number.isNaN(number) && lower !== undefined && !Number.isNaN(lower), result >= lower)
  * @ensures atMostUpper: implies(!Number.isNaN(number) && upper !== undefined && (lower === undefined || lower <= upper) && !Number.isNaN(upper), result <= upper)
  * @ensures unchanged: implies((lower === undefined || lower <= number) && (upper === undefined || number <= upper), Object.is(result, number))
+ * @ensures tooLow: implies(lower !== undefined && number < lower, result === lower)
+ * @ensures tooHigh: implies(upper !== undefined && number > upper && (lower === undefined || lower <= upper), result === upper)
  * @ensures oneOfInputs: Object.is(result, number) || result === lower || result === upper || Number.isNaN(result)
  */
 function baseClamp(number, lower, upper) {

@@ -22,6 +22,13 @@ var stringTag = '[object String]';
  * _.isString(1);
  * // => false
  */
+/**
+ * RattleScript contract.
+ *
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures implies(typeof value !== 'object' || value === null || Array.isArray(value), result === (typeof value === 'string'))
+ */
 function isString(value) {
   return typeof value == 'string' ||
     (!isArray(value) && isObjectLike(value) && baseGetTag(value) == stringTag);

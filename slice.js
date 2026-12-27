@@ -18,6 +18,17 @@ import toInteger from './toInteger.js';
  * @param {number} [end=array.length] The end position.
  * @returns {Array} Returns the slice of `array`.
  */
+/**
+ * RattleScript contract.
+ *
+ * @template T
+ * @param {readonly T[]} array
+ * @param {int} [start]
+ * @param {int} [end]
+ * @returns {readonly T[]}
+ * @ensures result.length === Math.max(0, ((end ?? array.length) < 0 ? Math.max(0, array.length + (end ?? array.length)) : Math.min(end ?? array.length, array.length)) - ((start ?? 0) < 0 ? Math.max(0, array.length + (start ?? 0)) : (start ?? 0)))
+ * @ensures forall(0, result.length, (i) => Object.is(result[i], array[((start ?? 0) < 0 ? Math.max(0, array.length + (start ?? 0)) : (start ?? 0)) + i]))
+ */
 function slice(array, start, end) {
   var length = array == null ? 0 : array.length;
   if (!length) {
