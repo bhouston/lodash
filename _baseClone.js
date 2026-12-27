@@ -98,7 +98,7 @@ cloneableTags[weakMapTag] = false;
  * @param {unknown} [object]
  * @param {unknown} [stack]
  * @returns {unknown}
- * @ensures implies((typeof value !== 'object' && typeof value !== 'function') || value === null, Object.is(result, value))
+ * @ensures implies(customizer === undefined && ((typeof value !== 'object' && typeof value !== 'function') || value === null), Object.is(result, value))
  */
 function baseClone(value, bitmask, customizer, key, object, stack) {
   var result,
