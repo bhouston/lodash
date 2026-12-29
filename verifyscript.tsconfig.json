@@ -115,6 +115,7 @@
     "stubFalse.js",
     "stubString.js",
     "stubTrue.js",
+    "sum.js",
     "tail.js",
     "take.js",
     "takeRight.js",
