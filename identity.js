@@ -17,8 +17,9 @@
 /**
  * VerifyScript contract, checked for any value.
  *
- * @param {unknown} value
- * @returns {unknown}
+ * @template T
+ * @param {T} value
+ * @returns {T}
  * @ensures Object.is(result, value)
  */
 function identity(value) {
