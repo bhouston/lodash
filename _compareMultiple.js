@@ -15,7 +15,7 @@ import compareAscending from './_compareAscending.js';
  * @returns {number} Returns the sort order indicator for `object`.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {{ readonly criteria: readonly number[], readonly index: number }} object
  * @param {{ readonly criteria: readonly number[], readonly index: number }} other

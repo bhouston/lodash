@@ -27,7 +27,7 @@ import toFinite from './toFinite.js';
  * // => 3
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {number} value
  * @returns {number}

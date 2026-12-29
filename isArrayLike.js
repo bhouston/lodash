@@ -27,7 +27,7 @@ import isLength from './isLength.js';
  * // => false
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {any} value
  * @returns {boolean}

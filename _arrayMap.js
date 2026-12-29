@@ -8,7 +8,7 @@
  * @returns {Array} Returns the new mapped array.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @template T, R
  * @param {readonly T[]} array

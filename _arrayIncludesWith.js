@@ -8,7 +8,7 @@
  * @returns {boolean} Returns `true` if `target` is found, else `false`.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @template T
  * @param {readonly T[]} array

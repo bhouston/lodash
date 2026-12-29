@@ -12,7 +12,7 @@ var argsTag = '[object Arguments]';
  * @returns {boolean} Returns `true` if `value` is an `arguments` object,
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {unknown} value
  * @returns {boolean}

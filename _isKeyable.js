@@ -6,7 +6,7 @@
  * @returns {boolean} Returns `true` if `value` is suitable, else `false`.
  */
 /**
- * RattleScript contract, checked for any value.
+ * VerifyScript contract, checked for any value.
  *
  * @param {unknown} value
  * @returns {boolean}

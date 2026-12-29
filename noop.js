@@ -11,7 +11,7 @@
  * // => [undefined, undefined]
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @returns {any}
  * @ensures result === undefined

@@ -9,7 +9,7 @@ import isIndex from './_isIndex.js';
  * @returns {*} Returns the nth element of `array`.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @template T
  * @param {readonly T[]} array

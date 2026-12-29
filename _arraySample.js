@@ -8,7 +8,7 @@ import baseRandom from './_baseRandom.js';
  * @returns {*} Returns the random element.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {readonly number[]} array
  * @returns {number | undefined}

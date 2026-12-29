@@ -10,7 +10,7 @@ import isPlainObject from './isPlainObject.js';
  * @returns {*} Returns the uncloned value or `undefined` to defer cloning to `_.cloneDeep`.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {unknown} value
  * @returns {unknown}

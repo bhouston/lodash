@@ -27,7 +27,7 @@ import toInteger from './toInteger.js';
  * // => false
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {unknown} value
  * @returns {boolean}

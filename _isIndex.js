@@ -13,7 +13,7 @@ var reIsUint = /^(?:0|[1-9]\d*)$/;
  * @returns {boolean} Returns `true` if `value` is a valid index, else `false`.
  */
 /**
- * RattleScript contract. It is not verified: `@trusted` makes RattleScript assume it.
+ * VerifyScript contract. It is not verified: `@trusted` makes VerifyScript assume it.
  *
  * @trusted
  * @param {int} value

@@ -29,7 +29,7 @@ import isNumber from './isNumber.js';
  * // => false
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {number} value
  * @returns {boolean}

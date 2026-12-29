@@ -14,7 +14,7 @@ import isObject from './isObject.js';
  *  else `false`.
  */
 /**
- * RattleScript contract. It is not verified: `@trusted` makes RattleScript assume it.
+ * VerifyScript contract. It is not verified: `@trusted` makes VerifyScript assume it.
  *
  * @trusted
  * @param {any} value

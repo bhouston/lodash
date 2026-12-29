@@ -12,7 +12,7 @@
  * // => ['', '']
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @returns {string}
  * @ensures result === ''

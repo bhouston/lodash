@@ -17,7 +17,7 @@ var symToStringTag = Symbol ? Symbol.toStringTag : undefined;
  * @returns {string} Returns the `toStringTag`.
  */
 /**
- * RattleScript contract. It is not verified: `@trusted` makes RattleScript assume it.
+ * VerifyScript contract. It is not verified: `@trusted` makes VerifyScript assume it.
  *
  * @trusted
  * @param {unknown} value

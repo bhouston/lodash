@@ -23,7 +23,7 @@ const CLONE_DEEP_FLAG = 1,
  * // => false
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {unknown} value
  * @returns {unknown}

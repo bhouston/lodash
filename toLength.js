@@ -32,7 +32,7 @@ var MAX_ARRAY_LENGTH = 4294967295;
  * // => 3
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {number} value
  * @returns {number}

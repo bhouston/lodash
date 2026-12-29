@@ -7,7 +7,7 @@
  * @returns {*} Returns the property value.
  */
 /**
- * RattleScript contract, checked for a string, or a missing value, and an index only.
+ * VerifyScript contract, checked for a string, or a missing value, and an index only.
  *
  * @param {string|null|undefined} object
  * @param {int} key

@@ -19,7 +19,7 @@ import toInteger from './toInteger.js';
  * @returns {Array} Returns the slice of `array`.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @template T
  * @param {readonly T[]} array

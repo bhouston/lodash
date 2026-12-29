@@ -12,7 +12,7 @@ var regexpTag = '[object RegExp]';
  * @returns {boolean} Returns `true` if `value` is a regexp, else `false`.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {unknown} value
  * @returns {boolean}

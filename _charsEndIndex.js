@@ -10,7 +10,7 @@ import baseIndexOf from './_baseIndexOf.js';
  * @returns {number} Returns the index of the last unmatched string symbol.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {readonly string[]} strSymbols
  * @param {readonly string[]} chrSymbols

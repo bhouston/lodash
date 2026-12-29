@@ -11,7 +11,7 @@ var reTrimStart = /^\s+/;
  * @returns {string} Returns the trimmed string.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {string} string
  * @returns {string}

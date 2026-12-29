@@ -11,7 +11,7 @@ var INFINITY = 1 / 0;
  * @returns {string|symbol} Returns the key.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {any} value
  * @returns {any}

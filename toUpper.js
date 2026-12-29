@@ -22,7 +22,7 @@ import toString from './toString.js';
  * // => '__FOO_BAR__'
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {unknown} value
  * @returns {string}

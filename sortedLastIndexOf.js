@@ -18,7 +18,7 @@ import eq from './eq.js';
  * // => 3
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {readonly number[]} array
  * @param {number} value

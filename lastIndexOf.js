@@ -29,7 +29,7 @@ var nativeMax = Math.max,
  * // => 1
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {readonly unknown[]} array
  * @param {unknown} value

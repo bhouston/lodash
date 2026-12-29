@@ -12,7 +12,7 @@ import strictIndexOf from './_strictIndexOf.js';
  * @returns {number} Returns the index of the matched value, else `-1`.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {readonly unknown[]} array
  * @param {unknown} value

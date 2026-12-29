@@ -8,7 +8,7 @@
  * @returns {Array} Returns the array of results.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @template R
  * @param {int} n

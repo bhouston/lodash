@@ -28,7 +28,7 @@ var nativeIsFinite = Number.isFinite;
  * // => false
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {unknown} value
  * @returns {boolean}

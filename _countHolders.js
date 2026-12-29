@@ -7,7 +7,7 @@
  * @returns {number} Returns the placeholder count.
  */
 /**
- * RattleScript contract, checked for arrays of numbers.
+ * VerifyScript contract, checked for arrays of numbers.
  *
  * @param {readonly number[]} array
  * @param {number} placeholder

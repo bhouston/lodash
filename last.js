@@ -13,7 +13,7 @@
  * // => 3
  */
 /**
- * RattleScript contract, checked for arrays of numbers.
+ * VerifyScript contract, checked for arrays of numbers.
  *
  * @param {readonly number[]} array
  * @returns {number | undefined}

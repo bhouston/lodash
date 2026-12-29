@@ -10,7 +10,7 @@
  * @returns {number} Returns the index of the matched value, else `-1`.
  */
 /**
- * RattleScript contract. It is not verified: `@trusted` makes RattleScript assume it.
+ * VerifyScript contract. It is not verified: `@trusted` makes VerifyScript assume it.
  *
  * @trusted
  * @param {readonly unknown[]} array

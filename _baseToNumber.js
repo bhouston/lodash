@@ -12,7 +12,7 @@ var NAN = 0 / 0;
  * @returns {number} Returns the number.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {any} value
  * @returns {number}

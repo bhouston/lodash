@@ -10,7 +10,7 @@ import baseIndexOf from './_baseIndexOf.js';
  * @returns {boolean} Returns `true` if `target` is found, else `false`.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {readonly unknown[]} array
  * @param {unknown} value

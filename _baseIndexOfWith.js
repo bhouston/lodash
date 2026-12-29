@@ -9,7 +9,7 @@
  * @returns {number} Returns the index of the matched value, else `-1`.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @template T
  * @param {readonly T[]} array

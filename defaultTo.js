@@ -19,7 +19,7 @@
  * // => 10
  */
 /**
- * RattleScript contract, checked for any value.
+ * VerifyScript contract, checked for any value.
  *
  * @param {unknown} value
  * @param {unknown} defaultValue

@@ -23,7 +23,7 @@ var stringTag = '[object String]';
  * // => false
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {unknown} value
  * @returns {boolean}

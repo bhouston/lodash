@@ -6,7 +6,7 @@
  * @returns {Array} Returns the converted array.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {string} string
  * @returns {readonly string[]}

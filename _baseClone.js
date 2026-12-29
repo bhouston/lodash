@@ -88,7 +88,7 @@ cloneableTags[weakMapTag] = false;
  * @returns {*} Returns the cloned value.
  */
 /**
- * RattleScript contract. It is not verified: `@trusted` makes RattleScript assume it.
+ * VerifyScript contract. It is not verified: `@trusted` makes VerifyScript assume it.
  *
  * @trusted
  * @param {unknown} value

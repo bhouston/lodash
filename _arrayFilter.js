@@ -8,7 +8,7 @@
  * @returns {Array} Returns the new filtered array.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {readonly number[]} array
  * @param {(value: number, index: number, array: readonly number[]) => boolean} predicate

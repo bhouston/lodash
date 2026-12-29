@@ -14,7 +14,7 @@
  * // => [1, 2, 3]
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {readonly number[]} array
  * @returns {readonly number[]}

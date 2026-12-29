@@ -12,7 +12,7 @@ var nativeFloor = Math.floor,
  * @returns {number} Returns the random number.
  */
 /**
- * RattleScript contract. It is not verified: `@trusted` makes RattleScript assume it.
+ * VerifyScript contract. It is not verified: `@trusted` makes VerifyScript assume it.
  *
  * @trusted
  * @param {int} lower

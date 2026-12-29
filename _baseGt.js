@@ -8,7 +8,7 @@
  *  else `false`.
  */
 /**
- * RattleScript contract, checked for numbers only.
+ * VerifyScript contract, checked for numbers only.
  *
  * @param {number} value
  * @param {number} other

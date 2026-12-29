@@ -23,7 +23,7 @@ import toInteger from './toInteger.js';
  * // => 'c';
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @template T
  * @param {readonly T[]} array

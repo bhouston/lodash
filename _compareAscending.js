@@ -9,7 +9,7 @@ import isSymbol from './isSymbol.js';
  * @returns {number} Returns the sort order indicator for `value`.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {number} value
  * @param {number} other

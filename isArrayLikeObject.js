@@ -27,7 +27,7 @@ import isObjectLike from './isObjectLike.js';
  * // => false
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {any} value
  * @returns {boolean}

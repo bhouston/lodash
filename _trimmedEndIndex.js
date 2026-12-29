@@ -10,7 +10,7 @@ var reWhitespace = /\s/;
  * @returns {number} Returns the index of the last non-whitespace character.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {string} string
  * @returns {int}

@@ -41,7 +41,7 @@ var freeParseInt = parseInt;
  * // => 3.2
  */
 /**
- * RattleScript contract. It is not verified: `@trusted` makes RattleScript assume it.
+ * VerifyScript contract. It is not verified: `@trusted` makes VerifyScript assume it.
  *
  * @trusted
  * @param {unknown} value

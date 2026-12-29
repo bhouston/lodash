@@ -22,7 +22,7 @@
  * // => [2, 1]
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @template T
  * @param {T} value

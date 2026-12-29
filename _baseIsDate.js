@@ -12,7 +12,7 @@ var dateTag = '[object Date]';
  * @returns {boolean} Returns `true` if `value` is a date object, else `false`.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {unknown} value
  * @returns {boolean}

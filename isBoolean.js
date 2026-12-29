@@ -22,7 +22,7 @@ var boolTag = '[object Boolean]';
  * // => false
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {unknown} value
  * @returns {boolean}

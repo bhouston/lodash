@@ -11,7 +11,7 @@ var arrayBufferTag = '[object ArrayBuffer]';
  * @returns {boolean} Returns `true` if `value` is an array buffer, else `false`.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {unknown} value
  * @returns {boolean}

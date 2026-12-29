@@ -17,7 +17,11 @@
     "John-David Dalton <john.david.dalton@gmail.com>",
     "Mathias Bynens <mathias@qiwi.be>"
   ],
+  "devDependencies": {
+    "verifyscript": "0.0.19"
+  },
   "scripts": {
-    "test": "echo \"See https://travis-ci.org/lodash-archive/lodash-cli for testing details.\""
+    "test": "echo \"See https://travis-ci.org/lodash-archive/lodash-cli for testing details.\"",
+    "verify": "vsc -p verifyscript.tsconfig.json"
   }
 }

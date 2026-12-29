@@ -18,7 +18,7 @@ import baseSortedIndex from './_baseSortedIndex.js';
  * // => 1
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {readonly number[]} array
  * @param {number} value

@@ -12,7 +12,7 @@
  * // => [true, true]
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @returns {boolean}
  * @ensures result === true

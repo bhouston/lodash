@@ -17,7 +17,7 @@
  * // => false
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @returns {readonly number[]}
  * @ensures result.length === 0

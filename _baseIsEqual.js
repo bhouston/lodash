@@ -16,7 +16,7 @@ import isObjectLike from './isObjectLike.js';
  * @returns {boolean} Returns `true` if the values are equivalent, else `false`.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {unknown} value
  * @param {unknown} other

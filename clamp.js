@@ -21,7 +21,7 @@ import toNumber from './toNumber.js';
  * // => 5
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {number} number
  * @param {number} [lower]

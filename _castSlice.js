@@ -10,7 +10,7 @@ import baseSlice from './_baseSlice.js';
  * @returns {Array} Returns the cast slice.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @template T
  * @param {readonly T[]} array

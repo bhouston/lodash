@@ -9,7 +9,7 @@
  *  else `false`.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @template T
  * @param {readonly T[]} array

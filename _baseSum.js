@@ -8,7 +8,7 @@
  * @returns {number} Returns the sum.
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {readonly number[]} array
  * @param {(value: number) => number} iteratee

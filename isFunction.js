@@ -25,7 +25,7 @@ var asyncTag = '[object AsyncFunction]',
  * // => false
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {unknown} value
  * @returns {boolean}

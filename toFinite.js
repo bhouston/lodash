@@ -28,7 +28,7 @@ var INFINITY = 1 / 0,
  * // => 3.2
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {number} value
  * @returns {number}

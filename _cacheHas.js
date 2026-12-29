@@ -7,7 +7,7 @@
  * @returns {boolean} Returns `true` if an entry for `key` exists, else `false`.
  */
 /**
- * RattleScript contract, checked for a native `Set` of strings only.
+ * VerifyScript contract, checked for a native `Set` of strings only.
  *
  * @param {ReadonlySet<string>} cache
  * @param {string} key

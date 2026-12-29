@@ -15,7 +15,7 @@ import baseSlice from './_baseSlice.js';
  * // => [1, 2]
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @template T
  * @param {readonly T[]} array

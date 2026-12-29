@@ -8,7 +8,7 @@
  * @returns {number} Returns the clamped number.
  */
 /**
- * RattleScript contract, checked for numbers, with either bound left out only.
+ * VerifyScript contract, checked for numbers, with either bound left out only.
  *
  * @param {number} number
  * @param {number|undefined} lower

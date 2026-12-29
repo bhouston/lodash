@@ -29,7 +29,7 @@ import baseIsEqual from './_baseIsEqual.js';
  * // => false
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {unknown} value
  * @param {unknown} other

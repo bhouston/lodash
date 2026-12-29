@@ -28,7 +28,7 @@ var MAX_SAFE_INTEGER = 9007199254740991;
  * // => false
  */
 /**
- * RattleScript contract, checked for any value.
+ * VerifyScript contract, checked for any value.
  *
  * @param {unknown} value
  * @returns {boolean}

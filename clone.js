@@ -30,7 +30,7 @@ const CLONE_SYMBOLS_FLAG = 4;
  * // => true
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {unknown} value
  * @returns {unknown}

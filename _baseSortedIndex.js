@@ -19,7 +19,7 @@ var MAX_ARRAY_LENGTH = 4294967295,
  *  into `array`.
  */
 /**
- * RattleScript contract. It is not verified: `@trusted` makes RattleScript assume it.
+ * VerifyScript contract. It is not verified: `@trusted` makes VerifyScript assume it.
  *
  * @trusted
  * @param {readonly number[]} array

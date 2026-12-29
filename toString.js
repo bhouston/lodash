@@ -22,7 +22,7 @@ import baseToString from './_baseToString.js';
  * // => '1,2,3'
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {unknown} value
  * @returns {string}

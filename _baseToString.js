@@ -19,7 +19,7 @@ var symbolProto = Symbol ? Symbol.prototype : undefined,
  * @returns {string} Returns the string.
  */
 /**
- * RattleScript contract. It is not verified: `@trusted` makes RattleScript assume it.
+ * VerifyScript contract. It is not verified: `@trusted` makes VerifyScript assume it.
  *
  * @trusted
  * @param {unknown} value

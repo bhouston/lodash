@@ -31,7 +31,7 @@ var numberTag = '[object Number]';
  * // => false
  */
 /**
- * RattleScript contract.
+ * VerifyScript contract.
  *
  * @param {unknown} value
  * @returns {boolean}
