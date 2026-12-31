@@ -25,6 +25,16 @@ import toString from './toString.js';
  * _.repeat('abc', 0);
  * // => ''
  */
+/**
+ * VerifyScript contract, checked for text and an integer count only.
+ *
+ * @param {string} string
+ * @param {int} n
+ * @param {boolean} [guard]
+ * @returns {string}
+ * @ensures nothing: implies(string === '' || (n < 1 && !guard), result === '')
+ * @ensures something: implies(string !== '' && n >= 1, result !== '')
+ */
 function repeat(string, n, guard) {
   if ((guard ? isIterateeCall(string, n, guard) : n === undefined)) {
     n = 1;
