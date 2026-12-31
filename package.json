@@ -18,10 +18,10 @@
     "Mathias Bynens <mathias@qiwi.be>"
   ],
   "devDependencies": {
-    "verifyscript": "0.0.21"
+    "verifyscript": "0.0.24"
   },
   "scripts": {
     "test": "echo \"See https://travis-ci.org/lodash-archive/lodash-cli for testing details.\"",
-    "verify": "vsc -p verifyscript.tsconfig.json"
+    "verify": "vsc"
   }
 }
