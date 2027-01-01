@@ -31,6 +31,17 @@ var MAX_ARRAY_LENGTH = 4294967295;
  * _.toLength('3.2');
  * // => 3
  */
+/**
+ * VerifyScript contract.
+ *
+ * @param {number} value
+ * @returns {number}
+ * @ensures 0 <= result && result <= 4294967295
+ * @ensures implies(Number.isInteger(value) && 0 <= value && value <= 4294967295, result === value)
+ * @ensures implies(Number.isInteger(value) && value > 4294967295, result === 4294967295)
+ * @ensures implies(Number.isInteger(value) && value < 0, result === 0)
+ * @ensures implies(Number.isNaN(value), result === 0)
+ */
 function toLength(value) {
   return value ? baseClamp(toInteger(value), 0, MAX_ARRAY_LENGTH) : 0;
 }

@@ -18,6 +18,16 @@ var MAX_ARRAY_LENGTH = 4294967295,
  * @returns {number} Returns the index at which `value` should be inserted
  *  into `array`.
  */
+/**
+ * VerifyScript contract. It is not verified: `@trusted` makes VerifyScript assume it.
+ *
+ * @trusted
+ * @param {readonly number[]} array
+ * @param {number} value
+ * @param {boolean} [retHighest]
+ * @returns {int}
+ * @ensures 0 <= result && result <= array.length
+ */
 function baseSortedIndex(array, value, retHighest) {
   var low = 0,
       high = array == null ? low : array.length;

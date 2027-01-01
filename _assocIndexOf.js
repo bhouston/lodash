@@ -8,6 +8,15 @@ import eq from './eq.js';
  * @param {*} key The key to search for.
  * @returns {number} Returns the index of the matched value, else `-1`.
  */
+/**
+ * VerifyScript contract, checked for pairs of numbers only.
+ *
+ * @param {readonly (readonly [number, number])[]} array
+ * @param {number} key
+ * @returns {int}
+ * @ensures -1 <= result && result < array.length
+ * @ensures found: result === -1 || array[result][0] === key || (Number.isNaN(array[result][0]) && Number.isNaN(key))
+ */
 function assocIndexOf(array, key) {
   var length = array.length;
   while (length--) {

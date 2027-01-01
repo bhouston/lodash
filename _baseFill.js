@@ -11,6 +11,17 @@ import toLength from './toLength.js';
  * @param {number} [end=array.length] The end position.
  * @returns {Array} Returns `array`.
  */
+/**
+ * VerifyScript contract, checked for numbers only.
+ *
+ * @param {number[]} array
+ * @param {number} value
+ * @param {int} start
+ * @param {int} [end]
+ * @returns {number[]}
+ * @ensures length: array.length === old(array.length)
+ * @ensures same: result === array
+ */
 function baseFill(array, value, start, end) {
   var length = array.length;
 
@@ -23,6 +34,11 @@ function baseFill(array, value, start, end) {
     end += length;
   }
   end = start > end ? 0 : toLength(end);
+  /**
+   * @invariant array.length === length
+   * @invariant 0 <= start && end <= array.length
+   * @decreases end - start
+   */
   while (start < end) {
     array[start++] = value;
   }

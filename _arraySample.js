@@ -7,6 +7,13 @@ import baseRandom from './_baseRandom.js';
  * @param {Array} array The array to sample.
  * @returns {*} Returns the random element.
  */
+/**
+ * VerifyScript contract.
+ *
+ * @param {readonly number[]} array
+ * @returns {number | undefined}
+ * @ensures array.length === 0 ? result === undefined : array.some((value) => Object.is(value, result))
+ */
 function arraySample(array) {
   var length = array.length;
   return length ? array[baseRandom(0, length - 1)] : undefined;

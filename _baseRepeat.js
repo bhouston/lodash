@@ -12,6 +12,15 @@ var nativeFloor = Math.floor;
  * @param {number} n The number of times to repeat the string.
  * @returns {string} Returns the repeated string.
  */
+/**
+ * VerifyScript contract.
+ *
+ * @param {string} string
+ * @param {int} n
+ * @returns {string}
+ * @ensures nothing: implies(string === '' || n < 1, result === '')
+ * @ensures something: implies(string !== '' && n >= 1, result !== '')
+ */
 function baseRepeat(string, n) {
   var result = '';
   if (!string || n < 1 || n > MAX_SAFE_INTEGER) {
@@ -19,6 +28,10 @@ function baseRepeat(string, n) {
   }
   // Leverage the exponentiation by squaring algorithm for a faster repeat.
   // See https://en.wikipedia.org/wiki/Exponentiation_by_squaring for more details.
+  /**
+   * @invariant n >= 1 && string !== ''
+   * @decreases n
+   */
   do {
     if (n % 2) {
       result += string;

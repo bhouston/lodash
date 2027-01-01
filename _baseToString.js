@@ -18,6 +18,14 @@ var symbolProto = Symbol ? Symbol.prototype : undefined,
  * @param {*} value The value to process.
  * @returns {string} Returns the string.
  */
+/**
+ * VerifyScript contract. It is not verified: `@trusted` makes VerifyScript assume it.
+ *
+ * @trusted
+ * @param {unknown} value
+ * @returns {string}
+ * @ensures implies(typeof value === 'string', result === value)
+ */
 function baseToString(value) {
   // Exit early for strings to avoid a performance hit in some environments.
   if (typeof value == 'string') {

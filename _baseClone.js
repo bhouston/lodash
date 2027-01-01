@@ -87,6 +87,19 @@ cloneableTags[weakMapTag] = false;
  * @param {Object} [stack] Tracks traversed objects and their clone counterparts.
  * @returns {*} Returns the cloned value.
  */
+/**
+ * VerifyScript contract. It is not verified: `@trusted` makes VerifyScript assume it.
+ *
+ * @trusted
+ * @param {unknown} value
+ * @param {number} [bitmask]
+ * @param {unknown} [customizer]
+ * @param {unknown} [key]
+ * @param {unknown} [object]
+ * @param {unknown} [stack]
+ * @returns {unknown}
+ * @ensures implies(customizer === undefined && ((typeof value !== 'object' && typeof value !== 'function') || value === null), Object.is(result, value))
+ */
 function baseClone(value, bitmask, customizer, key, object, stack) {
   var result,
       isDeep = bitmask & CLONE_DEEP_FLAG,

@@ -21,6 +21,13 @@ var weakSetTag = '[object WeakSet]';
  * _.isWeakSet(new Set);
  * // => false
  */
+/**
+ * VerifyScript contract.
+ *
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures implies(typeof value !== 'object' || value === null, !result)
+ */
 function isWeakSet(value) {
   return isObjectLike(value) && baseGetTag(value) == weakSetTag;
 }

@@ -21,6 +21,16 @@
  * _.isArray(_.noop);
  * // => false
  */
-var isArray = Array.isArray;
+/**
+ * VerifyScript contract.
+ *
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures result === Array.isArray(value)
+ * @ensures implies(typeof value !== 'object' || value === null, !result)
+ */
+function isArray(value) {
+  return Array.isArray(value);
+}
 
 export default isArray;

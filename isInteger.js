@@ -26,6 +26,13 @@ import toInteger from './toInteger.js';
  * _.isInteger('3');
  * // => false
  */
+/**
+ * VerifyScript contract.
+ *
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures result === (typeof value === 'number' && Number.isInteger(value))
+ */
 function isInteger(value) {
   return typeof value == 'number' && value == toInteger(value);
 }

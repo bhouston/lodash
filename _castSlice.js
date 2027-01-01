@@ -9,6 +9,17 @@ import baseSlice from './_baseSlice.js';
  * @param {number} [end=array.length] The end position.
  * @returns {Array} Returns the cast slice.
  */
+/**
+ * VerifyScript contract.
+ *
+ * @template T
+ * @param {readonly T[]} array
+ * @param {int} start
+ * @param {int} [end]
+ * @returns {readonly T[]}
+ * @ensures result.length === Math.max(0, (end === undefined ? array.length : end < 0 ? Math.max(0, array.length + end) : Math.min(end, array.length)) - (start < 0 ? Math.max(0, array.length + start) : start))
+ * @ensures forall(0, result.length, (i) => Object.is(result[i], array[(start < 0 ? Math.max(0, array.length + start) : start) + i]))
+ */
 function castSlice(array, start, end) {
   var length = array.length;
   end = end === undefined ? length : end;

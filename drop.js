@@ -26,6 +26,17 @@ import toInteger from './toInteger.js';
  * _.drop([1, 2, 3], 0);
  * // => [1, 2, 3]
  */
+/**
+ * VerifyScript contract.
+ *
+ * @template T
+ * @param {readonly T[]} array
+ * @param {int} [n]
+ * @param {unknown} [guard]
+ * @returns {readonly T[]}
+ * @ensures result.length === Math.max(0, array.length - (n === undefined || guard ? 1 : Math.max(0, n)))
+ * @ensures forall(0, result.length, (i) => Object.is(result[i], array[(n === undefined || guard ? 1 : Math.max(0, n)) + i]))
+ */
 function drop(array, n, guard) {
   var length = array == null ? 0 : array.length;
   if (!length) {

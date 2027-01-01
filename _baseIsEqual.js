@@ -15,6 +15,18 @@ import isObjectLike from './isObjectLike.js';
  * @param {Object} [stack] Tracks traversed `value` and `other` objects.
  * @returns {boolean} Returns `true` if the values are equivalent, else `false`.
  */
+/**
+ * VerifyScript contract.
+ *
+ * @param {unknown} value
+ * @param {unknown} other
+ * @param {number} [bitmask]
+ * @param {any} [customizer]
+ * @param {any} [stack]
+ * @returns {boolean}
+ * @ensures implies(value === other, result)
+ * @ensures implies(value === null || value === undefined || other === null || other === undefined || (typeof value !== 'object' && typeof other !== 'object'), result === (value === other || (Number.isNaN(value) && Number.isNaN(other))))
+ */
 function baseIsEqual(value, other, bitmask, customizer, stack) {
   if (value === other) {
     return true;

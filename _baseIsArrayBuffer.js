@@ -10,6 +10,13 @@ var arrayBufferTag = '[object ArrayBuffer]';
  * @param {*} value The value to check.
  * @returns {boolean} Returns `true` if `value` is an array buffer, else `false`.
  */
+/**
+ * VerifyScript contract.
+ *
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures implies(typeof value !== 'object' || value === null, !result)
+ */
 function baseIsArrayBuffer(value) {
   return isObjectLike(value) && baseGetTag(value) == arrayBufferTag;
 }

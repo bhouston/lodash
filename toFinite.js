@@ -27,6 +27,14 @@ var INFINITY = 1 / 0,
  * _.toFinite('3.2');
  * // => 3.2
  */
+/**
+ * VerifyScript contract.
+ *
+ * @param {number} value
+ * @returns {number}
+ * @ensures Number.isFinite(result)
+ * @ensures implies(typeof value === 'number' && Number.isFinite(value), Object.is(result, value))
+ */
 function toFinite(value) {
   if (!value) {
     return value === 0 ? value : 0;

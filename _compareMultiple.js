@@ -14,10 +14,21 @@ import compareAscending from './_compareAscending.js';
  * @param {boolean[]|string[]} orders The order to sort by for each property.
  * @returns {number} Returns the sort order indicator for `object`.
  */
+/**
+ * VerifyScript contract.
+ *
+ * @param {{ readonly criteria: readonly number[], readonly index: number }} object
+ * @param {{ readonly criteria: readonly number[], readonly index: number }} other
+ * @param {readonly string[]} orders
+ * @returns {number}
+ * @requires object.criteria.length === other.criteria.length
+ * @ensures implies(forall(0, object.criteria.length, (i) => object.criteria[i] === other.criteria[i]), Object.is(result, object.index - other.index))
+ * @ensures forall(0, object.criteria.length, (k) => implies(object.criteria[k] !== other.criteria[k] && forall(0, k, (i) => object.criteria[i] === other.criteria[i]), result === ((object.criteria[k] > other.criteria[k] || Number.isNaN(object.criteria[k])) === (k < orders.length && orders[k] === 'desc') ? -1 : 1)))
+ */
 function compareMultiple(object, other, orders) {
+  const objCriteria = object.criteria,
+      othCriteria = other.criteria;
   var index = -1,
-      objCriteria = object.criteria,
-      othCriteria = other.criteria,
       length = objCriteria.length,
       ordersLength = orders.length;
 

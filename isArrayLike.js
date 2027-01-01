@@ -26,6 +26,15 @@ import isLength from './isLength.js';
  * _.isArrayLike(_.noop);
  * // => false
  */
+/**
+ * VerifyScript contract.
+ *
+ * @param {any} value
+ * @returns {boolean}
+ * @ensures implies(value === null || value === undefined || typeof value === 'number' || typeof value === 'boolean' || typeof value === 'bigint' || typeof value === 'symbol', !result)
+ * @ensures implies(typeof value === 'string', result)
+ * @ensures value === null || value === undefined || !result || Number.isSafeInteger(value.length)
+ */
 function isArrayLike(value) {
   return value != null && isLength(value.length) && !isFunction(value);
 }

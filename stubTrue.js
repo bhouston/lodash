@@ -11,6 +11,12 @@
  * _.times(2, _.stubTrue);
  * // => [true, true]
  */
+/**
+ * VerifyScript contract.
+ *
+ * @returns {boolean}
+ * @ensures result === true
+ */
 function stubTrue() {
   return true;
 }

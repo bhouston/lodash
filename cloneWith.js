@@ -1,7 +1,7 @@
 import baseClone from './_baseClone.js';
 
 /** Used to compose bitmasks for cloning. */
-var CLONE_SYMBOLS_FLAG = 4;
+const CLONE_SYMBOLS_FLAG = 4;
 
 /**
  * This method is like `_.clone` except that it accepts `customizer` which
@@ -33,6 +33,14 @@ var CLONE_SYMBOLS_FLAG = 4;
  * // => 'BODY'
  * console.log(el.childNodes.length);
  * // => 0
+ */
+/**
+ * VerifyScript contract.
+ *
+ * @param {unknown} value
+ * @param {unknown} [customizer]
+ * @returns {unknown}
+ * @ensures implies(typeof customizer !== 'function' && ((typeof value !== 'object' && typeof value !== 'function') || value === null), Object.is(result, value))
  */
 function cloneWith(value, customizer) {
   customizer = typeof customizer == 'function' ? customizer : undefined;

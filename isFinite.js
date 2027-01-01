@@ -1,7 +1,5 @@
-import root from './_root.js';
-
 /* Built-in method references for those with the same name as other `lodash` methods. */
-var nativeIsFinite = root.isFinite;
+var nativeIsFinite = Number.isFinite;
 
 /**
  * Checks if `value` is a finite primitive number.
@@ -28,6 +26,13 @@ var nativeIsFinite = root.isFinite;
  *
  * _.isFinite('3');
  * // => false
+ */
+/**
+ * VerifyScript contract.
+ *
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures result === Number.isFinite(value)
  */
 function isFinite(value) {
   return typeof value == 'number' && nativeIsFinite(value);

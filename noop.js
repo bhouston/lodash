@@ -10,6 +10,12 @@
  * _.times(2, _.noop);
  * // => [undefined, undefined]
  */
+/**
+ * VerifyScript contract.
+ *
+ * @returns {any}
+ * @ensures result === undefined
+ */
 function noop() {
   // No operation performed.
 }

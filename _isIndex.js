@@ -12,6 +12,15 @@ var reIsUint = /^(?:0|[1-9]\d*)$/;
  * @param {number} [length=MAX_SAFE_INTEGER] The upper bounds of a valid index.
  * @returns {boolean} Returns `true` if `value` is a valid index, else `false`.
  */
+/**
+ * VerifyScript contract. It is not verified: `@trusted` makes VerifyScript assume it.
+ *
+ * @trusted
+ * @param {int} value
+ * @param {int} length
+ * @returns {boolean}
+ * @ensures result === (0 <= value && value < length)
+ */
 function isIndex(value, length) {
   var type = typeof value;
   length = length == null ? MAX_SAFE_INTEGER : length;

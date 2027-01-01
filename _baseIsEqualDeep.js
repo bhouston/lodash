@@ -35,6 +35,19 @@ var hasOwnProperty = objectProto.hasOwnProperty;
  * @param {Object} [stack] Tracks traversed `object` and `other` objects.
  * @returns {boolean} Returns `true` if the objects are equivalent, else `false`.
  */
+/**
+ * VerifyScript contract. It is not verified: `@trusted` makes VerifyScript assume it.
+ *
+ * @trusted
+ * @param {any} object
+ * @param {any} other
+ * @param {any} bitmask
+ * @param {any} customizer
+ * @param {(value: any, other: any, bitmask: any, customizer: any, stack: any) => boolean} equalFunc
+ * @param {any} stack
+ * @returns {boolean}
+ * @ensures result === true || result === false
+ */
 function baseIsEqualDeep(object, other, bitmask, customizer, equalFunc, stack) {
   var objIsArr = isArray(object),
       othIsArr = isArray(other),

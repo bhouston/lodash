@@ -21,6 +21,13 @@ import toString from './toString.js';
  * _.toUpper('__foo_bar__');
  * // => '__FOO_BAR__'
  */
+/**
+ * VerifyScript contract.
+ *
+ * @param {unknown} value
+ * @returns {string}
+ * @ensures implies(value === null || value === undefined, result === '')
+ */
 function toUpper(value) {
   return toString(value).toUpperCase();
 }

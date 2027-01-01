@@ -27,11 +27,23 @@ var nativeMax = Math.max;
  * _.indexOf([1, 2, 1, 2], 2, 2);
  * // => 3
  */
+/**
+ * VerifyScript contract.
+ *
+ * @param {readonly unknown[]} array
+ * @param {unknown} value
+ * @param {int} [fromIndex]
+ * @returns {int}
+ * @ensures result === -1 || (0 <= result && result < array.length && (fromIndex ?? 0) <= result)
+ * @ensures implies(!Number.isNaN(value), result === -1 || array[result] === value)
+ * @ensures implies(!Number.isNaN(value), forall((fromIndex ?? 0) < 0 ? Math.max(0, array.length + (fromIndex ?? 0)) : (fromIndex ?? 0), result === -1 ? array.length : result, (i) => array[i] !== value))
+ */
 function indexOf(array, value, fromIndex) {
   var length = array == null ? 0 : array.length;
   if (!length) {
     return -1;
   }
+  /** @type {int} */
   var index = fromIndex == null ? 0 : toInteger(fromIndex);
   if (index < 0) {
     index = nativeMax(length + index, 0);

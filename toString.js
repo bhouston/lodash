@@ -21,6 +21,14 @@ import baseToString from './_baseToString.js';
  * _.toString([1, 2, 3]);
  * // => '1,2,3'
  */
+/**
+ * VerifyScript contract.
+ *
+ * @param {unknown} value
+ * @returns {string}
+ * @ensures implies(value === null || value === undefined, result === '')
+ * @ensures implies(typeof value === 'string', result === value)
+ */
 function toString(value) {
   return value == null ? '' : baseToString(value);
 }

@@ -26,6 +26,18 @@ import toInteger from './toInteger.js';
  * _.takeRight([1, 2, 3], 0);
  * // => []
  */
+/**
+ * VerifyScript contract.
+ *
+ * @template T
+ * @param {readonly T[]} array
+ * @param {int} [n]
+ * @param {unknown} [guard]
+ * @returns {readonly T[]}
+ * @requires n === undefined || n >= array.length - 9007199254740991
+ * @ensures result.length === Math.min(array.length, (n === undefined || guard ? 1 : Math.max(0, n)))
+ * @ensures forall(0, result.length, (i) => Object.is(result[i], array[Math.max(0, array.length - (n === undefined || guard ? 1 : Math.max(0, n))) + i]))
+ */
 function takeRight(array, n, guard) {
   var length = array == null ? 0 : array.length;
   if (!length) {

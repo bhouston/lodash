@@ -24,6 +24,13 @@ var asyncTag = '[object AsyncFunction]',
  * _.isFunction(/abc/);
  * // => false
  */
+/**
+ * VerifyScript contract.
+ *
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures implies((typeof value !== 'object' && typeof value !== 'function') || value === null, !result)
+ */
 function isFunction(value) {
   if (!isObject(value)) {
     return false;

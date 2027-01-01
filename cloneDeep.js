@@ -1,7 +1,7 @@
 import baseClone from './_baseClone.js';
 
 /** Used to compose bitmasks for cloning. */
-var CLONE_DEEP_FLAG = 1,
+const CLONE_DEEP_FLAG = 1,
     CLONE_SYMBOLS_FLAG = 4;
 
 /**
@@ -21,6 +21,13 @@ var CLONE_DEEP_FLAG = 1,
  * var deep = _.cloneDeep(objects);
  * console.log(deep[0] === objects[0]);
  * // => false
+ */
+/**
+ * VerifyScript contract.
+ *
+ * @param {unknown} value
+ * @returns {unknown}
+ * @ensures implies((typeof value !== 'object' && typeof value !== 'function') || value === null, Object.is(result, value))
  */
 function cloneDeep(value) {
   return baseClone(value, CLONE_DEEP_FLAG | CLONE_SYMBOLS_FLAG);

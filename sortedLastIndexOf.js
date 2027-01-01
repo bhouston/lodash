@@ -17,11 +17,19 @@ import eq from './eq.js';
  * _.sortedLastIndexOf([4, 5, 5, 5, 6], 5);
  * // => 3
  */
+/**
+ * VerifyScript contract.
+ *
+ * @param {readonly number[]} array
+ * @param {number} value
+ * @returns {int}
+ * @ensures result === -1 || (0 <= result && result < array.length && (array[result] === value || (Number.isNaN(array[result]) && Number.isNaN(value))))
+ */
 function sortedLastIndexOf(array, value) {
   var length = array == null ? 0 : array.length;
   if (length) {
     var index = baseSortedIndex(array, value, true) - 1;
-    if (eq(array[index], value)) {
+    if (index > -1 && eq(array[index], value)) {
       return index;
     }
   }

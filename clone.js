@@ -1,7 +1,7 @@
 import baseClone from './_baseClone.js';
 
 /** Used to compose bitmasks for cloning. */
-var CLONE_SYMBOLS_FLAG = 4;
+const CLONE_SYMBOLS_FLAG = 4;
 
 /**
  * Creates a shallow clone of `value`.
@@ -28,6 +28,13 @@ var CLONE_SYMBOLS_FLAG = 4;
  * var shallow = _.clone(objects);
  * console.log(shallow[0] === objects[0]);
  * // => true
+ */
+/**
+ * VerifyScript contract.
+ *
+ * @param {unknown} value
+ * @returns {unknown}
+ * @ensures implies((typeof value !== 'object' && typeof value !== 'function') || value === null, Object.is(result, value))
  */
 function clone(value) {
   return baseClone(value, CLONE_SYMBOLS_FLAG);

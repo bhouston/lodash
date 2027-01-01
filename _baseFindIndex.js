@@ -9,6 +9,18 @@
  * @param {boolean} [fromRight] Specify iterating from right to left.
  * @returns {number} Returns the index of the matched value, else `-1`.
  */
+/**
+ * VerifyScript contract. It is not verified: `@trusted` makes VerifyScript assume it.
+ *
+ * @trusted
+ * @param {readonly unknown[]} array
+ * @param {any} predicate
+ * @param {int} fromIndex
+ * @param {boolean} [fromRight]
+ * @returns {int}
+ * @requires fromRight ? -1 <= fromIndex && fromIndex < array.length : 0 <= fromIndex
+ * @ensures result === -1 || (0 <= result && result < array.length && (fromRight ? result <= fromIndex : fromIndex <= result))
+ */
 function baseFindIndex(array, predicate, fromIndex, fromRight) {
   var length = array.length,
       index = fromIndex + (fromRight ? 1 : -1);

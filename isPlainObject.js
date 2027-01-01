@@ -46,6 +46,14 @@ var objectCtorString = funcToString.call(Object);
  * _.isPlainObject(Object.create(null));
  * // => true
  */
+/**
+ * VerifyScript contract. It is not verified: `@trusted` makes VerifyScript assume it.
+ *
+ * @trusted
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures implies((typeof value !== 'object' && typeof value !== 'function') || value === null, !result)
+ */
 function isPlainObject(value) {
   if (!isObjectLike(value) || baseGetTag(value) != objectTag) {
     return false;

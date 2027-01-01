@@ -40,6 +40,14 @@ var freeParseInt = parseInt;
  * _.toNumber('3.2');
  * // => 3.2
  */
+/**
+ * VerifyScript contract. It is not verified: `@trusted` makes VerifyScript assume it.
+ *
+ * @trusted
+ * @param {unknown} value
+ * @returns {number}
+ * @ensures implies(typeof value === 'number', Object.is(result, value))
+ */
 function toNumber(value) {
   if (typeof value == 'number') {
     return value;

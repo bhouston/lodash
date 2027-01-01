@@ -10,6 +10,13 @@ var reTrimStart = /^\s+/;
  * @param {string} string The string to trim.
  * @returns {string} Returns the trimmed string.
  */
+/**
+ * VerifyScript contract.
+ *
+ * @param {string} string
+ * @returns {string}
+ * @ensures implies(string === '', result === '')
+ */
 function baseTrim(string) {
   return string
     ? string.slice(0, trimmedEndIndex(string) + 1).replace(reTrimStart, '')

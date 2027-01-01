@@ -26,6 +26,17 @@ import toInteger from './toInteger.js';
  * _.take([1, 2, 3], 0);
  * // => []
  */
+/**
+ * VerifyScript contract.
+ *
+ * @template T
+ * @param {readonly T[]} array
+ * @param {int} [n]
+ * @param {unknown} [guard]
+ * @returns {readonly T[]}
+ * @ensures result.length === Math.min(array.length, (n === undefined || guard ? 1 : Math.max(0, n)))
+ * @ensures forall(0, result.length, (i) => Object.is(result[i], array[i]))
+ */
 function take(array, n, guard) {
   if (!(array && array.length)) {
     return [];

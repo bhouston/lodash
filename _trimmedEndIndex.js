@@ -9,6 +9,13 @@ var reWhitespace = /\s/;
  * @param {string} string The string to inspect.
  * @returns {number} Returns the index of the last non-whitespace character.
  */
+/**
+ * VerifyScript contract.
+ *
+ * @param {string} string
+ * @returns {int}
+ * @ensures -1 <= result && result < string.length
+ */
 function trimmedEndIndex(string) {
   var index = string.length;
 

@@ -14,6 +14,14 @@
  * console.log(_.identity(object) === object);
  * // => true
  */
+/**
+ * VerifyScript contract, checked for any value.
+ *
+ * @template T
+ * @param {T} value
+ * @returns {T}
+ * @ensures Object.is(result, value)
+ */
 function identity(value) {
   return value;
 }

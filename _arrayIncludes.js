@@ -9,6 +9,15 @@ import baseIndexOf from './_baseIndexOf.js';
  * @param {*} target The value to search for.
  * @returns {boolean} Returns `true` if `target` is found, else `false`.
  */
+/**
+ * VerifyScript contract.
+ *
+ * @param {readonly unknown[]} array
+ * @param {unknown} value
+ * @returns {boolean}
+ * @ensures implies(array.length === 0, !result)
+ * @ensures implies(!Number.isNaN(value), result === array.includes(value))
+ */
 function arrayIncludes(array, value) {
   var length = array == null ? 0 : array.length;
   return !!length && baseIndexOf(array, value, 0) > -1;
