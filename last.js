@@ -13,10 +13,11 @@
  * // => 3
  */
 /**
- * VerifyScript contract, checked for arrays of numbers.
+ * VerifyScript contract, checked for arrays of any element type.
  *
- * @param {readonly number[]} array
- * @returns {number | undefined}
+ * @template T
+ * @param {readonly T[]} array
+ * @returns {T | undefined}
  * @ensures empty: array.length !== 0 || result === undefined
  * @ensures last: array.length === 0 || Object.is(result, array[array.length - 1])
  */

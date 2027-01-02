@@ -17,10 +17,11 @@
  * // => undefined
  */
 /**
- * VerifyScript contract, checked for arrays of numbers.
+ * VerifyScript contract, checked for arrays of any element type.
  *
- * @param {readonly number[]} array
- * @returns {number | undefined}
+ * @template T
+ * @param {readonly T[]} array
+ * @returns {T | undefined}
  * @ensures empty: array.length !== 0 || result === undefined
  * @ensures first: array.length === 0 || Object.is(result, array[0])
  */
